@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خطة عمل التسويق الرقمي | باقة نسيم</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        sea: {
+                            deep: '#001219',
+                            blue: '#003554',
+                            turquoise: '#005f73',
+                            accent: '#0a9396',
+                            bright: '#94d2bd'
+                        }
+                    },
+                    animation: {
+                        'glow': 'glow 3s ease-in-out infinite',
+                        'float': 'float 5s ease-in-out infinite',
+                        'fadeInUp': 'fadeInUp 1s ease-out forwards',
+                    },
+                    keyframes: {
+                        glow: {
+                            '0%, 100%': { boxShadow: '0 0 10px rgba(10, 147, 150, 0.3), inset 0 0 5px rgba(10, 147, 150, 0.2)' },
+                            '50%': { boxShadow: '0 0 25px rgba(148, 210, 189, 0.6), inset 0 0 10px rgba(148, 210, 189, 0.3)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(40px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(180deg, #001219 0%, #003554 50%, #005f73 100%);
+            color: #e9ecef;
+            min-height: 100vh;
+            scroll-behavior: smooth;
+        }
+        .glass-panel {
+            background: rgba(0, 53, 84, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(148, 210, 189, 0.1);
+        }
+        .logo-frame {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(8px);
+            border: 2px solid rgba(148, 210, 189, 0.3);
+            border-radius: 20px;
+            padding: 10px;
+            display: inline-block;
+        }
+        .logo-img {
+            width: 110px;
+            height: 110px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+        .watermark {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            z-index: 100;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .watermark:hover { transform: scale(1.15) rotate(5deg); }
+        .whatsapp-btn {
+            background-color: #25D366;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .whatsapp-btn:hover {
+            background-color: #128C7E;
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(37, 211, 102, 0.4);
+        }
+        .motion-section {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .motion-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .text-gradient {
+            background: linear-gradient(to left, #94d2bd, #0a9396);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .pause-point {
+            border: 2px dashed #94d2bd;
+            animation: pulse-border 2s infinite;
+        }
+        @keyframes pulse-border {
+            0%, 100% { border-color: #94d2bd; }
+            50% { border-color: transparent; }
+        }
+    </style>
+</head>
+<body class="relative">
+
+    <!-- Floating Watermark -->
+    <a href="https://shera3agency.com/" target="_blank" rel="noopener noreferrer" class="watermark animate-float">
+        <div class="logo-frame animate-glow">
+            <img src="https://i.ibb.co/xKLT4Bgd/file.jpg" alt="Shera3 Logo" class="w-14 h-14 object-cover rounded-lg">
+        </div>
+    </a>
+
+    <!-- Header / Cover Section -->
+    <header class="pt-24 pb-20 px-6 text-center animate-fadeInUp">
+        <div class="mb-10 animate-float">
+            <div class="logo-frame animate-glow shadow-2xl">
+                <img src="https://i.ibb.co/xKLT4Bgd/file.jpg" alt="Logo" class="logo-img">
+            </div>
+        </div>
+        <h1 class="text-4xl md:text-7xl font-black text-sea-bright mb-4 tracking-tight">خطة عمل التسويق الرقمي</h1>
+        <h2 class="text-2xl md:text-4xl font-bold text-gradient mb-8">Digital Marketing Plan</h2>
+        <div class="flex justify-center gap-2 flex-wrap text-sm md:text-base opacity-80">
+            <span class="bg-sea-blue px-4 py-1 rounded-full border border-sea-accent">حماية من العرق</span>
+            <span class="bg-sea-blue px-4 py-1 rounded-full border border-sea-accent">مقاومة البكتيريا</span>
+            <span class="bg-sea-blue px-4 py-1 rounded-full border border-sea-accent">طارد للروائح</span>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 pb-24 space-y-20">
+
+        <!-- Section 1: Product Overview -->
+        <section class="motion-section glass-panel p-8 md:p-12 rounded-[40px]">
+            <h3 class="text-3xl font-bold text-sea-accent mb-8 border-r-4 border-sea-bright pr-4">أولاً: نبذة عن المنتج (Product Overview)</h3>
+            <div class="space-y-6">
+                <p class="text-lg leading-relaxed">المتجر متخصص في إنتاج وبيع ملابس بتقنية متطورة تحمي من: (العرق، البكتيريا، والروائح الكريهة).</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-sea-blue/40 p-6 rounded-2xl border-r-4 border-sea-bright">
+                        <h4 class="font-bold text-sea-bright mb-4">الميزة التنافسية للتقنية:</h4>
+                        <p class="text-sm">تقنية مشابهة للنانو تكنولوجي ولكنها: أوفر من حيث السعر، وأعلى من حيث العمر الافتراضي. (تقنية النانو تفقد كفاءتها بعد حوالي 20 غسلة).</p>
+                    </div>
+                    <div class="bg-sea-blue/40 p-6 rounded-2xl border-r-4 border-sea-accent">
+                        <h4 class="font-bold text-sea-accent mb-4">كفاءة المنتج الفنية:</h4>
+                        <ul class="text-sm space-y-2">
+                            <li>• تقل كفاءتها بنسبة 4% فقط بعد حوالي 320 غسلة.</li>
+                            <li>• تحافظ على الشكل والمظهر وتقلل الحاجة لتغيير الملابس.</li>
+                            <li>• تمثل هذه المزايا الأساس للرسائل التسويقية.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Goals -->
+        <section class="motion-section space-y-8">
+            <h3 class="text-3xl font-bold text-sea-accent mb-4 border-r-4 border-sea-bright pr-4">ثانياً: أهداف الخطة التسويقية</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="glass-panel p-6 rounded-2xl text-sm">• بناء وعي قوي بالمنتج وتقنيته.</div>
+                <div class="glass-panel p-6 rounded-2xl text-sm">• توضيح المشكلة التي يعاني منها السوق حالياً.</div>
+                <div class="glass-panel p-6 rounded-2xl text-sm">• تقديم المنتج كحل عملي واقتصادي طويل المدى.</div>
+                <div class="glass-panel p-6 rounded-2xl text-sm">• بناء ثقة مع العملاء (B2C و B2B).</div>
+                <div class="glass-panel p-6 rounded-2xl text-sm">• زيادة الطلب والمبيعات بشكل مطرد.</div>
+                <div class="glass-panel p-6 rounded-2xl text-sm">• استهداف قطاعات محددة ذات احتياج حقيقي.</div>
+            </div>
+        </section>
+
+        <!-- Section 3: Pillars -->
+        <section class="motion-section glass-panel p-8 rounded-[40px] text-center border-b-4 border-sea-bright">
+            <h3 class="text-2xl font-bold text-sea-bright mb-6">ثالثاً: تقسيم الخطة التسويقية</h3>
+            <p class="mb-8 opacity-80">تعتمد الخطة على محورين أساسيين مدعومين بخدمة الميديا برودكشن:</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <div class="bg-sea-accent text-white px-6 py-3 rounded-xl font-bold">إدارة السوشيال ميديا وبناء البراند</div>
+                <div class="bg-sea-blue px-6 py-3 rounded-xl font-bold border border-sea-accent">الحملات الإعلانية المدفوعة (Paid Ads)</div>
+            </div>
+        </section>
+
+        <!-- المحور الأول -->
+        <section class="space-y-12">
+            <div class="motion-section flex items-center gap-4">
+                <div class="h-1.5 w-12 bg-sea-accent"></div>
+                <h3 class="text-3xl font-bold text-sea-bright">المحور الأول: خطة السوشيال ميديا (Social Media Plan)</h3>
+            </div>
+
+            <!-- 1. Analysis -->
+            <div class="motion-section glass-panel p-8 rounded-[40px]">
+                <h4 class="text-xl font-bold text-sea-accent mb-6">1️⃣ مرحلة التحليل المستمر (Market & Account Analysis)</h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs opacity-90">
+                    <div class="p-3 bg-sea-blue/30 rounded-lg">• تحليل السوق المستهدف</div>
+                    <div class="p-3 bg-sea-blue/30 rounded-lg">• تحليل المنافسين (المباشرين وغير المباشرين)</div>
+                    <div class="p-3 bg-sea-blue/30 rounded-lg">• تحليل المتجر ومنتجاته وأسعاره</div>
+                    <div class="p-3 bg-sea-blue/30 rounded-lg">• دراسة سلوك الجمهور</div>
+                    <div class="p-3 bg-sea-blue/30 rounded-lg">• رصد الفرص غير المستغلة في السوق</div>
+                    <div class="p-3 bg-sea-blue/30 rounded-lg">• تحليل أنواع المحتوى الناجحة في المجال</div>
+                </div>
+            </div>
+
+            <!-- 2. Attention Strategy -->
+            <div class="motion-section glass-panel p-8 rounded-[40px]">
+                <h4 class="text-xl font-bold text-sea-accent mb-6">2️⃣ بناء استراتيجية جذب الانتباه ورفع التفاعل</h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="space-y-4">
+                        <h5 class="font-bold text-sea-bright underline">أهداف المرحلة:</h5>
+                        <ul class="text-sm space-y-2">
+                            <li>• زيادة الوعي بالمنتج وجذب انتباه الجمهور.</li>
+                            <li>• رفع معدلات التفاعل وتثقيف السوق حول المشكلة.</li>
+                            <li>• بناء جمهور مهتم ومؤهل لقرار الشراء.</li>
+                        </ul>
+                    </div>
+                    <div class="space-y-4">
+                        <h5 class="font-bold text-sea-bright underline">أنواع المحتوى:</h5>
+                        <ul class="text-sm space-y-2">
+                            <li>• محتوى توعوي وتعليمي يوضح المشكلة والحل.</li>
+                            <li>• محتوى مقارن بين التقنيات المختلفة.</li>
+                            <li>• فيديوهات قصيرة (Reels / Shorts) ومواقف واقعية.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Media Production -->
+            <div class="motion-section glass-panel p-8 rounded-[40px]">
+                <h4 class="text-xl font-bold text-sea-accent mb-6">3️⃣ الميديا برودكشن (تصوير المحتوى)</h4>
+                <p class="text-sm mb-6">يتم تنفيذ التصوير بناءً على الميزانية المحددة ويشمل:</p>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center text-xs">
+                    <div class="p-4 bg-sea-accent/10 rounded-2xl border border-sea-accent/20">تصوير المنتجات</div>
+                    <div class="p-4 bg-sea-accent/10 rounded-2xl border border-sea-accent/20">تصوير استخدام حقيقي</div>
+                    <div class="p-4 bg-sea-accent/10 rounded-2xl border border-sea-accent/20">تصوير سيناريوهات توضيحية</div>
+                    <div class="p-4 bg-sea-accent/10 rounded-2xl border border-sea-accent/20">فيديوهات واقعية وتمثيلية</div>
+                </div>
+                <div class="mt-8 pt-6 border-t border-sea-accent/10 grid grid-cols-2 md:grid-cols-4 gap-2 text-center text-[10px] uppercase font-bold text-sea-bright">
+                    <span>تصميم جرافيك</span>
+                    <span>مونتاج فيديو</span>
+                    <span>كتابة محتوى</span>
+                    <span>جدولة النشر</span>
+                </div>
+            </div>
+
+            <!-- 4. Management -->
+            <div class="motion-section glass-panel p-8 rounded-[40px]">
+                <h4 class="text-xl font-bold text-sea-accent mb-6">4️⃣ إدارة الحسابات والتحسين المستمر</h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm opacity-90">
+                    <p>• متابعة أداء المحتوى وتحليل الريتش والتفاعل.</p>
+                    <p>• تحسين الأفكار بناءً على النتائج واستغلال التريندات.</p>
+                    <p>• تطوير المحتوى لزيادة الوصول وبناء قاعدة جماهيرية.</p>
+                </div>
+            </div>
+
+            <!-- Video Methodology -->
+            <div class="motion-section bg-sea-accent/5 p-10 rounded-[40px] border-2 border-sea-accent/20 text-center">
+                <h4 class="text-2xl font-bold text-sea-bright mb-8">أفكار المحتوى (Problem – Pause – Solution)</h4>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-6">
+                    <div class="p-6 glass-panel rounded-2xl w-full">عرض المشكلة</div>
+                    <div class="p-4 pause-point rounded-full font-black text-sea-bright">PAUSE</div>
+                    <div class="p-6 glass-panel rounded-2xl w-full border-2 border-sea-accent">عرض الحل والنتيجة</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- B2B Detailed Sectors -->
+        <section class="space-y-12">
+            <h3 class="motion-section text-3xl font-bold text-sea-accent mb-4 border-r-4 border-sea-bright pr-4">رابعاً: أفكار المحتوى حسب القطاعات (B2B)</h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- 1. Restaurants -->
+                <div class="motion-section glass-panel p-8 rounded-[35px] space-y-4">
+                    <div class="flex justify-between items-center">
+                        <h4 class="text-xl font-bold text-sea-bright">1️⃣ قطاع المطاعم (4-5 نجوم)</h4>
+                        <span class="text-2xl">🍽️</span>
+                    </div>
+                    <div class="text-sm space-y-2 opacity-90">
+                        <p><strong class="text-red-400">المشكلة:</strong> ويتر يتعرض لانسكاب أكل، بقع واضحة، وروائح غير مرغوبة تشوه صورة المطعم.</p>
+                        <p><strong class="text-sea-accent">الحل:</strong> ملابس المنتج حيث البقع لا تثبت ولا روائح، مما يعطي مظهراً نظيفاً واحترافياً دائماً.</p>
+                        <p class="pt-2 italic text-xs">القيمة: الحفاظ على البراند، تقليل تكلفة تغيير الزي، وتحسين تجربة العميل.</p>
+                    </div>
+                </div>
+
+                <!-- 2. Hotels -->
+                <div class="motion-section glass-panel p-8 rounded-[35px] space-y-4">
+                    <div class="flex justify-between items-center">
+                        <h4 class="text-xl font-bold text-sea-bright">2️⃣ قطاع الفنادق</h4>
+                        <span class="text-2xl">🏨</span>
+                    </div>
+                    <div class="text-sm space-y-2 opacity-90">
+                        <p><strong class="text-red-400">المشكلة:</strong> موظفو الاستقبال والروم سيرفيس، ضغط عمل وتعرق وروائح تؤثر على تجربة النزيل.</p>
+                        <p><strong class="text-sea-accent">الحل:</strong> ملابس تحافظ على النظافة والمظهر، وتوفر راحة أطول أثناء العمل وصورة فندقية احترافية.</p>
+                    </div>
+                </div>
+
+                <!-- 3. Medical -->
+                <div class="motion-section glass-panel p-8 rounded-[35px] space-y-4">
+                    <div class="flex justify-between items-center">
+                        <h4 class="text-xl font-bold text-sea-bright">3️⃣ القطاع الطبي</h4>
+                        <span class="text-2xl">🩺</span>
+                    </div>
+                    <div class="text-sm space-y-2 opacity-90">
+                        <p><strong class="text-red-400">المشكلة:</strong> ساعات عمل طويلة، تعرق مستمر، احتمالية انتقال بكتيريا، وعدم راحة أثناء العمل.</p>
+                        <p><strong class="text-sea-accent">الحل:</strong> ملابس مقاومة للبكتيريا، راحة أعلى، وأمان أكبر للطبيب والمريض.</p>
+                    </div>
+                </div>
+
+                <!-- 4. Firefighters -->
+                <div class="motion-section glass-panel p-8 rounded-[35px] space-y-4">
+                    <div class="flex justify-between items-center">
+                        <h4 class="text-xl font-bold text-sea-bright">4️⃣ رجال الإطفاء</h4>
+                        <span class="text-2xl">🚒</span>
+                    </div>
+                    <div class="text-sm space-y-2 opacity-90">
+                        <p><strong class="text-red-400">المشكلة:</strong> مجهود عالي، حرارة وتعرق شديد، وتلف سريع للملابس التقليدية.</p>
+                        <p><strong class="text-sea-accent">الحل:</strong> ملابس تتحمل الغسيل المتكرر، عمر افتراضي طويل، وانخفاض كبير في تكلفة الاستبدال.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sampling Strategy -->
+            <div class="motion-section bg-sea-blue/60 p-10 rounded-[40px] border border-sea-bright/20">
+                <h4 class="text-2xl font-bold text-sea-bright mb-6 text-center">استراتيجية الهدايا التجريبية (Sampling Strategy)</h4>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                    <div class="p-4 bg-white/5 rounded-2xl">الاتفاق مع مطاعم مختارة وإرسال ملابس كهدايا تجريبية.</div>
+                    <div class="p-4 bg-white/5 rounded-2xl">استخدام المنتج لفترة حقيقية وتصوير "فيدباك" واقعي.</div>
+                    <div class="p-4 bg-white/5 rounded-2xl">المقابل: خصم مستقبلي واستخدام الفيديو في الحملات الإعلانية.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- المحور الثاني -->
+        <section class="space-y-12">
+            <div class="motion-section flex items-center gap-4">
+                <div class="h-1.5 w-12 bg-sea-accent"></div>
+                <h3 class="text-3xl font-bold text-sea-bright">المحور الثاني: خطة الحملات الإعلانية (Paid Advertising Plan)</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- 1. Pre-launch -->
+                <div class="motion-section glass-panel p-8 rounded-[40px]">
+                    <h4 class="text-xl font-bold text-sea-accent mb-6">1. مرحلة ما قبل الإطلاق</h4>
+                    <p class="text-sm mb-4">تحليل السوق، المنافسين، والجمهور المستهدف. تحسين الـ CRO عبر:</p>
+                    <ul class="text-xs space-y-2 opacity-80">
+                        <li>• صفحات المنتج والرسائل التسويقية.</li>
+                        <li>• تحسين واجهة الاستخدام (Call To Action).</li>
+                    </ul>
+                </div>
+                <!-- 2. Strategy -->
+                <div class="motion-section glass-panel p-8 rounded-[40px]">
+                    <h4 class="text-xl font-bold text-sea-accent mb-6">2. بناء الاستراتيجية الإعلانية</h4>
+                    <div class="flex gap-4 mb-6">
+                        <span class="bg-sea-accent/20 px-3 py-1 rounded text-xs">Awareness</span>
+                        <span class="bg-sea-accent/20 px-3 py-1 rounded text-xs">Leads</span>
+                        <span class="bg-sea-accent/20 px-3 py-1 rounded text-xs">Sales</span>
+                    </div>
+                    <p class="text-xs">المنصات: Meta (Reels), Google (B2B), Snapchat (Sectors).</p>
+                </div>
+                <!-- 3. Execution -->
+                <div class="motion-section glass-panel p-8 rounded-[40px]">
+                    <h4 class="text-xl font-bold text-sea-accent mb-6">3. إطلاق الحملات</h4>
+                    <ul class="text-xs space-y-2 opacity-80">
+                        <li>• استخدام فيديوهات Problem / Solution.</li>
+                        <li>• تقسيم الحملات حسب القطاع (B2C و B2B).</li>
+                        <li>• اختبار أكثر من رسالة وإعلان (A/B Testing).</li>
+                    </ul>
+                </div>
+                <!-- 4. Optimization -->
+                <div class="motion-section glass-panel p-8 rounded-[40px]">
+                    <h4 class="text-xl font-bold text-sea-accent mb-6">4. التحليل والتحسين المستمر</h4>
+                    <ul class="text-xs space-y-2 opacity-80">
+                        <li>• تحليل النتائج وتحسين الاستهداف.</li>
+                        <li>• تقليل تكلفة الاكتساب وزيادة الـ ROI.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="glass-panel mt-20 py-20 px-6 text-center border-t-2 border-sea-accent/10">
+        <div class="mb-10 animate-float">
+            <div class="logo-frame animate-glow">
+                <img src="https://i.ibb.co/xKLT4Bgd/file.jpg" alt="Logo Footer" class="w-20 h-20 object-cover rounded-xl">
+            </div>
+        </div>
+        <div class="mb-12">
+            <a href="https://wa.me/966552809979" target="_blank" rel="noopener noreferrer" class="whatsapp-btn text-white font-bold py-5 px-14 rounded-full text-xl shadow-2xl">
+                ابدأ مشروعك التسويقي الآن
+            </a>
+        </div>
+        <p class="text-gray-400 text-lg">جميع الحقوق محفوظة لدى <span class="text-sea-bright font-bold">shera3 agency</span></p>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.motion-section').forEach(section => {
+            observer.observe(section);
+        });
+
+        window.addEventListener('load', () => {
+            document.querySelectorAll('.motion-section').forEach(section => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top < window.innerHeight) {
+                    section.classList.add('visible');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
